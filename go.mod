@@ -1,8 +1,8 @@
 module github.com/JyotinderSingh/task-queue
 
-go 1.21
+go 1.24
 
-require google.golang.org/grpc v1.60.0
+require google.golang.org/grpc v1.70.0
 
 require (
 	dario.cat/mergo v1.0.0 // indirect
