@@ -9,9 +9,11 @@ services:
       POSTGRES_USER: ${POSTGRES_USER}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
     volumes:
-      - ./data:/var/lib/postgresql/data
+      - postgres_data:/var/lib/postgresql/data
     ports:
       - "5432:5432"
+
+
 
   scheduler:
     build:
@@ -49,3 +51,6 @@ services:
       WORKER_ADDRESS: worker
     depends_on:
       - coordinator
+
+volumes:
+  postgres_data:
